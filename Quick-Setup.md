@@ -24,8 +24,7 @@ is a list of packages that you may need to use this project:
 
     - `libsfml-dev` if you are on a platform that have `SFML 3.0.1`
       (e.g. `sid` or `experimental`)
-    - `libx11-dev libxrandr-dev libxcursor-dev libxi-dev libudev-dev` and
-      `libfreetype-dev libvorbis-dev libflac-dev` if you only have `SFML 2.6.2`
+    - `libx11-dev libxrandr-dev libxcursor-dev libxi-dev libudev-dev libfreetype-dev libvorbis-dev libflac-dev` if you only have `SFML 2.6.2`
       or lower available, as the simulator build system will try to download
       and compile the last SFML version from source.
 
